@@ -1,4 +1,3 @@
-# Development tools setup guide
 Quick setup guide to help you get all the development tools we use
 
 # VS Code
